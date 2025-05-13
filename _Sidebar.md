@@ -1,9 +1,15 @@
-- [Home](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki)
-- [Project Title](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Project-Title)
-- [Problem Statement](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Problem-Statement)
-- [Bill of Materials](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Bill-of-Materials-(BOM))
-- [Circuit & CAD Files](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Circuit-&-CAD-Files)
-- [Solution Overview](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Solution-Overview)
-- [SDG Goals Associated](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/SDG-Goals-Associated)
-- [Media Gallery](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/Media-Gallery)
-- [License](https://github.com/MakersAsylumIndia/Bowl_Buddy/wiki/License)
+- [Home](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki)
+- [Bill of Materials (BOM)](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Bill-of-Materials-(BOM))
+- [Circuit & CAD Files](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Circuit-&-CAD-Files)
+- [License](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/License)
+- [Media Gallery](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Media-Gallery)
+- [Problem Statement](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Problem-Statement)
+- [Project Title](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Project-Title)
+- [SDG Goals Associated](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/SDG-Goals-Associated)
+- [Solution Overview](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki/Solution-Overview)
+
+
+
+
+
+
