@@ -1,1 +1,1 @@
-Welcome to the CARPE-DIEM wiki!
+Welcome to the Bowl-Buddy wiki!
