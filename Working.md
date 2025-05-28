@@ -1,1 +1,2 @@
-shows the work we did throught the diffrent days
+This reflects the work we carried out over several days of development.
+
