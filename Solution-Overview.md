@@ -1,15 +1,13 @@
 ## 💡 Solution Overview
 
-> _Summarise how your project solves the problem using technology/design._
+Our solution involves a mat that is divided into a grid of squares where each square represents a spot for the bowler to bowl. Using information from our user our app will calculate where the user should bowl and accordingly light up the LEDs of that square. Using piezo-electric sensors, we will detect where the user has actually bowled and help him/her improve through a gamified system or simple advice
 
 ---
 
 ## 🛠️ Skills Applied
 
-> _List the key skills you applied in this project:_
 - Electronics
-- Coding (Arduino/Python/etc.)
-- CAD Design
+- Coding (Arduino)
 - Fabrication
 - 3D Printing
 - Research
